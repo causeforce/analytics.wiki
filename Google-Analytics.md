@@ -1,3 +1,27 @@
+* [Goals / Funnels](#goals-/-funnels)
+* [2017](#2017)
+
+# Goals / Funnels
+
+* _Taken from [https://community.blackbaud.com/forums/viewtopic/135/27381?post_id=100371](Luminate Forum)_
+
+In your goal details, make the destination a regex rule of `.*pg=rthanks.*` and you're good to go.
+
+The dot means "match any character", the asterisk means "match 0 or more of previous character", and the text is what's unique to the page you're tracking. So, If you want to add a funnel in GA, just use the same format and swap out the rthanks for whatever's in the URLS leading up to the thank you page (set it to not required, since some users will probably skip steps in the process). In our case, we've got:
+```
+.*pg=ptype.*
+.*pg=reg.*
+.*pg=waiver.*
+.*pg=regsummary.*
+.*pg=paymentForm.*
+```
+As for donations, you want `.*donation=completed.*` for the goal page. funnel will probably be something like:
+```
+.*pg=pfind.*
+.*donation=form1.*
+```
+
+
 #2017
 
 * [Toronto](#toronto-2017)
