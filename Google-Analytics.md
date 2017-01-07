@@ -1,3 +1,15 @@
+* _A note about the Google Analytics Javascript_
+
+All GA script _must be_ modified to include cross-domain tracking. Registration & Donation take users to Blackbaud's secure domain of `secure2.convio.net`.
+```
+ga('create', 'TRACKING_ID', 'auto', {'allowLinker': true});
+ga('require', 'linker');
+ga('linker:autoLink', ['secure2.convio.net']);
+```
+[https://support.google.com/analytics/answer/1034342?hl=en](Cross Domain Tracking)
+
+---
+
 * [Goals / Funnels](#goals-/-funnels)
 * [2017](#2017)
 
@@ -20,14 +32,14 @@ As for donations, you want `.*donation=completed.*` for the goal page. funnel wi
 .*pg=pfind.*
 .*donation=form1.*
 ```
-
-
-#2017
-
+---
+# 2017
 * [Toronto](#toronto-2017)
 * [Vancouver](#vancouver-2017)
 * [Montreal](#montreal-2017)
 * [Alberta](#alberta-2017)
+
+---
 
 # Toronto 2017
 ### Tracking ID: UA-89878215-2
@@ -67,12 +79,49 @@ As for donations, you want `.*donation=completed.*` for the goal page. funnel wi
   ga('require', 'linker');
   ga('linker:autoLink', ['secure2.convio.net'] );
   ga('send', 'pageview');
-  ga('send', 'pageview');
 </script>
 <!-- end GA -->
 ```
 
 
 # Montreal 2017
+### Tracking ID: UA-89878215-5
+* with cross-domain tracking
+* added to `<head>` in Luminate Online wrapper
+
+```javascript
+<!-- MG's Google Analytics mo17.conquercancer.ca -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-89878215-5', 'auto', {'allowLinker': true});
+  ga('require', 'linker');
+  ga('linker:autoLink', ['secure2.convio.net']);
+  ga('send', 'pageview');
+</script>
+<!-- end GA -->
+```
 
 # Alberta 2017
+### Tracking ID: UA-89878215-4
+* with cross-domain tracking
+* added to `<head>` in Luminate Online wrapper
+
+```javascript
+<!-- MG's Google Analytics ab17.conquercancer.ca -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-89878215-4', 'auto', {'allowLinker': true});
+  ga('require', 'linker');
+  ga('linker:autoLink', ['secure2.convio.net']);
+  ga('send', 'pageview');
+</script>
+<!-- end GA -->
+```
