@@ -1,11 +1,11 @@
 #2017
 
-* [[Toronto2017|Toronto2017]]
-* [[Vancouver2017|Vancouver2017]]
-* [[Montreal2017|Montreal2017]]
-* [[Alberta2017|Alberta2017]]
+* [Toronto](#toronto-2017)
+* [Vancouver](#vancouver-2017)
+* [Montreal](#montreal-2017)
+* [Alberta](#alberta-2017)
 
-#Toronto 2017
+# Toronto 2017
 ### Tracking ID: UA-89878215-2
 * with cross-domain tracking
 * added to `<head>` in Luminate Online wrapper
@@ -26,8 +26,8 @@
 <!-- end MG's GA -->
 ```
 
-#Vancouver 2017
+# Vancouver 2017
 
-#Montreal 2017
+# Montreal 2017
 
-#Alberat 2017
+# Alberta 2017
