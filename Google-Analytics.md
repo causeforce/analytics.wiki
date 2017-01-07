@@ -1,6 +1,6 @@
-* _A note about the Google Analytics Javascript_
+### All Google Analytics script _must be_ modified to include cross-domain tracking.
 
-All GA script _must be_ modified to include cross-domain tracking. Registration & Donation take users to Blackbaud's secure domain of `secure2.convio.net`.
+Registration & Donation take users to Blackbaud's secure domain of `secure2.convio.net`
 ```
 ga('create', 'TRACKING_ID', 'auto', {'allowLinker': true});
 ga('require', 'linker');
