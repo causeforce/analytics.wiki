@@ -31,6 +31,7 @@ As for donations, you want `.*donation=completed.*` for the goal page. funnel wi
 ```
 .*pg=pfind.*
 .*donation=form1.*
+.*donation=completed.*
 ```
 ---
 # 2017
