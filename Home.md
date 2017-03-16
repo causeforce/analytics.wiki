@@ -1,6 +1,4 @@
-This is the guide to all things analytics.
+# CauseForce documentation
 
-
-## Toronto 2017
 
  
