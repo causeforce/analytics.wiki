@@ -31,6 +31,8 @@ Inspect the `<select>` element for 'How did you hear about us?'. This will have 
      <option selected disabled>Please select response</option>
      <option value="value1">value1</option>
 </select>
+
+<input type="submit" name="ACTION_SUBMIT_SURVEY_RESPONSE" id="ACTION_SUBMIT_SURVEY_RESPONSE" value="Request Info">
 ```
 
 The `<option value="">` in the 'How did you hear about us?' must be the same as provided in the survey, otherwise the form will not send successfully.
