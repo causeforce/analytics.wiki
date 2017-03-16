@@ -27,3 +27,7 @@ jQuery('.top-part-list-created dl dt a').each(function() {
     });
 
 ```
+
+## Going Forward
+
+Ideally the Leaderboards / Automated Lists should all be in the same format so the implementation across different Luminate instances can be streamlined. They are currently in HTML format; if the lists can be provided in XML, or even better, JSON, it will be easier for the Front & Back End Developers to manipulate the data.
