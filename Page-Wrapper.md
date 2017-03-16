@@ -10,6 +10,8 @@
 
 ## Setup > Page Wrapper Setup
 
+_e.g. TO17 Wrapper_ > Manage Versions
+
 ### Site Title
 
 The title you enter here will be added after the title of any pages associated with this page wrapper 
@@ -55,7 +57,7 @@ This is where you layout the HTML structure of your website.
 
 
 <!-- wrapper footer -->
-<convio:session name="51" param="to17_footer_v2"></convio:session>        
+<convio:session name="51" param="to17_footer"></convio:session>        
 <!-- end wrapper footer -->
 
 <!-- js -->
@@ -64,6 +66,8 @@ This is where you layout the HTML structure of your website.
 ```
 
 This starts every page with a `header`, followed by a `div#page-wrapper` containing the Blackbaud rendered content _e.g. PageBuilder, Registration, Donation, Participant Center, etc._
+
+_(Oddly, this is the 'placeholder' tag, though that's what is used to render content)_
 
 ```<convio:session name="63" param="2"></convio:session>```
 
